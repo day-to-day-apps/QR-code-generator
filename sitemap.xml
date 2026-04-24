@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://qr-generator.daytodayapps-contact.workers.dev/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://qr-generator.daytodayapps-contact.workers.dev/"/>
+        <xhtml:link rel="alternate" hreflang="pl" href="https://qr-generator.daytodayapps-contact.workers.dev/pl/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://qr-generator.daytodayapps-contact.workers.dev/de/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://qr-generator.daytodayapps-contact.workers.dev/fr/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://qr-generator.daytodayapps-contact.workers.dev/es/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://qr-generator.daytodayapps-contact.workers.dev/it/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://qr-generator.daytodayapps-contact.workers.dev/pt/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://qr-generator.daytodayapps-contact.workers.dev/nl/"/>
+        <xhtml:link rel="alternate" hreflang="cs" href="https://qr-generator.daytodayapps-contact.workers.dev/cs/"/>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://qr-generator.daytodayapps-contact.workers.dev/uk/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://qr-generator.daytodayapps-contact.workers.dev/"/>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/pl/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/de/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/fr/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/es/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/it/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/pt/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/nl/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/cs/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://qr-generator.daytodayapps-contact.workers.dev/uk/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+</urlset>
